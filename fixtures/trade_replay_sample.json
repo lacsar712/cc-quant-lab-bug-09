@@ -1,0 +1,31 @@
+{
+  "catalog": "hengchi-offline",
+  "kind": "trade_replay",
+  "label": "quant-bug-09-成交双计 同号成交复现夹具",
+  "trades": [
+    {
+      "receipt": "RCPT-FIX-0001",
+      "symbol_code": "IF主连",
+      "direction": "多",
+      "offset": "开",
+      "lots": 1,
+      "price": 3500.0
+    },
+    {
+      "receipt": "RCPT-FIX-0001",
+      "symbol_code": "IF主连",
+      "direction": "多",
+      "offset": "开",
+      "lots": 1,
+      "price": 3500.0
+    },
+    {
+      "receipt": "RCPT-FIX-0002",
+      "symbol_code": "IF主连",
+      "direction": "空",
+      "offset": "开",
+      "lots": 2,
+      "price": 3490.0
+    }
+  ]
+}
